@@ -13,5 +13,14 @@
 ### **Permissions**
 - Make sure all bash scripts, and executable files in the project have the necessary read/write permissions on your machine (you have to manually do this as the owner/administrator of your device), and that you have the necessary permissions to execute such commands (e.g., `sudo`):
     - Use this command: `chmod +x <file>`.
-### **How to Run**
+### **Other Notes**
+- The streaming pipeline only streams `.mp4` video file formats, encoded using the `H.264` video codec.
+## **How to Run**
+0) Make sure you have cloned/forked this repository to your local repository, or downloaded the files into your device. Open the project directory in the terminal.
+1) Run `sudo ./setup.sh` to install all necessary dependencies.
+2) Run `sudo ./run_experiment <scenario> <path to video file>` (see scenario profiles below for reference).
 
+### **Scenario Profiles**
+|Scenario|Description|
+---------------------
+|optimal|Static 100 Mbps link between the Server and the Client|
