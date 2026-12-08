@@ -7,7 +7,7 @@
 ### **Deployment**
 - The project has two (2) deployment environments:
     - Virtualization using [VMware Workstation Pro 17](https://www.vmware.com/info/workstation-pro/evaluation) Virtual Machines (VMs).
-    - Bare-metal boot using [Live Bootable USB](https://ubuntu.com/tutorials/create-a-usb-stick-on-windows#1-overview) and [Full Bare-metal installation]([Ubuntu 26.04 (Resolute Raccoon)](https://ubuntu.com/download/desktop). Please follow the appropriate installation guides.
+    - Bare-metal boot using [Live Bootable USB](https://ubuntu.com/tutorials/create-a-usb-stick-on-windows#1-overview) and [Full Bare-metal installation](https://ubuntu.com/download/desktop). Please follow the appropriate installation guides.
 ### **Development and Setup**
 * Make sure that you have installed the necessary packages required by the project. (Refer to the `setup.sh` bash script within the project repository). Furthermore, you may run the `setup.sh` script to install all required dependencies, without doing so manually. Run `sudo ./setup.sh`.
 ### **Permissions**
