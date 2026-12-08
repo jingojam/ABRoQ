@@ -18,9 +18,12 @@
 ## **How to Run**
 0) Make sure you have cloned/forked this repository to your local repository, or downloaded the files into your device. Open the project directory in the terminal.
 1) Run `sudo ./setup.sh` to install all necessary dependencies.
-2) Run `sudo ./run_experiment <scenario> <path to video file>` (see scenario profiles below for reference).
+2) Run `sudo ./run_experiment <optimal/middle/suboptimal/packet_loss> <path to video file>` (see scenario profiles below for reference).
 
 ### **Scenario Profiles**
-|Scenario|Description|
----------------------
-|optimal|Static 100 Mbps link between the Server and the Client|
+| Scenario | Description |
+| -------- | -------- |
+| Optimal | Static 100 Mbps link. |
+| Middle | Oscillating link. (Oscillates between 12 Mbps and 6 Mbps every 3 seconds). |
+| Suboptimal | Bottleneck link. Maintains link bandwidth of 12 Mbps for a short duration, and then drops down to 3 Mbps. |
+| Packet Loss | Static 100 Mbps link with a 5% random packet loss rate. |
